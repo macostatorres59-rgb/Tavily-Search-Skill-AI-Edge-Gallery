@@ -1,0 +1,3 @@
+[submodule "awesome-cli"]
+	path = awesome-cli
+	url = https://github.com/umutphp/awesome-cli.git
